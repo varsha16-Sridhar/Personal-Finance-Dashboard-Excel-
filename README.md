@@ -6,7 +6,7 @@ This project is a dynamic Personal Finance Dashboard built in Microsoft Excel, d
 Dashboard Features
 
 Key metrics include:
- Total Income, Total Expenses, Net Savings, and Savings %
+Total Income, Total Expenses, Net Savings, and Savings %
 Charts for:
 Income sources (Pie Chart)
 Monthly trends (Bar Chart)
